@@ -569,6 +569,7 @@
   .card,.step-body,.az-body,.model-row>div{min-width:0}
   p code,td code{overflow-wrap:anywhere}
   pre{overflow-x:auto}
+  p code,td code{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -605,15 +606,149 @@
 
 <!-- ── CONTENT ───────────────────────────────────── -->
 <main class="content">
+
+
+<!-- ════════════════════════════════
+     TAB 1 — WHAT IS GEMINI
+════════════════════════════════ -->
 <div class="tab-panel active" id="tab-overview">
-<div class="section"><p class="eyebrow ">Start here</p><h2>What exactly is Gemini?</h2><p>"Gemini" is Google's name for its AI. It names several things at once: a chat app, a set of models, features inside Google apps and a developer service.</p><div class="analogy"><p>Think of a car brand. There is the engine, the car you drive, and the parts you can buy to build your own. Same name, three very different things.</p></div><div class="card-grid c3 section"><div class="card"><span class="card-badge cb-red">Models</span><h3>The engines</h3><p>Helium, Neon, Carbon and others. A <strong>model</strong> is the trained AI that produces the answers.</p></div><div class="card"><span class="card-badge cb-blue">Products</span><h3>The cars</h3><p>The Gemini app, Gemini Notebook, and Gemini inside Gmail, Docs and Sheets.</p></div><div class="card"><span class="card-badge cb-green">Platform</span><h3>The parts</h3><p>Google AI Studio and the Gemini API. An <strong>API</strong> lets your own code talk to the model.</p></div></div></div>
-<div class="section"><p class="eyebrow ">History</p><h2>From Bard to Gemini</h2><div class="tbl-wrap"><table><thead><tr><th>When</th><th>What happened</th></tr></thead><tbody><tr><td><span class="tag tag-k">Mar 2023</span></td><td>Google launches Bard, its first public AI chat.</td></tr><tr><td><span class="tag tag-k">Dec 2023</span></td><td>Gemini 1.0 is announced.</td></tr><tr><td><span class="tag tag-k">Feb 2024</span></td><td>Bard is renamed Gemini.</td></tr><tr><td><span class="tag tag-k">May 2026</span></td><td>Gemini 3.5 Flash and Gemini Omni arrive.</td></tr><tr><td><span class="tag tag-k">Jul 2026</span></td><td>NotebookLM is renamed Gemini Notebook.</td></tr><tr><td><span class="tag tag-k">Oct–Nov 2026</span></td><td>The Gemini 4 family arrives: Argon, then Carbon, Neon and Hydrogen.</td></tr><tr><td><span class="tag tag-k">Dec 2026</span></td><td>Gems give way to Skills. A new Gemini agent launches. Gemini Helium ships.</td></tr></tbody></table></div></div>
-<div class="section"><p class="eyebrow ">Core concept</p><h2>What "multimodal" means</h2><p><strong>Multimodal</strong> means one model can work with more than text: images, audio, video and documents too.</p><div class="analogy"><p>A friend who can only read your letters, compared with one who can also look at your photo and hear your voice message.</p></div><p>So you can show Gemini a photo of a broken bike chain and ask how to fix it. No extra tool is needed to describe the picture first.</p></div>
-<div class="section"><p class="eyebrow ">Positioning</p><h2>Gemini, ChatGPT and Claude</h2><div class="card-grid c3 section"><div class="card"><span class="card-badge cb-red">Gemini</span><h3>Often best when</h3><p>You live in Gmail, Docs, Drive, Maps or Android, or you work with video.</p></div><div class="card"><span class="card-badge cb-blue">ChatGPT</span><h3>Often best when</h3><p>You want its wide set of apps and plugins, or your team already uses it.</p></div><div class="card"><span class="card-badge cb-green">Claude</span><h3>Often best when</h3><p>You do long writing, document analysis or agent-style coding.</p></div></div><div class="callout gold"><p class="callout-label">Honest note</p><p>All three change every few weeks. These are starting points, not rankings. Try your own task on each.</p></div></div>
-</div>
+
+  <div class="section">
+    <p class="eyebrow">Start here</p>
+    <h2>What exactly is Gemini?</h2>
+    <p>The word "Gemini" shows up in a lot of different contexts — a chat app, an AI model, a Workspace feature, an API. That's not an accident: Gemini is Google's unified AI brand, spanning every layer from the underlying model to the consumer product to the developer platform.</p>
+    <p>Before going further, it helps to think in three distinct layers. Confusing these is the most common source of confusion for newcomers:</p>
+
+    <div class="card-grid c3 section">
+      <div class="card">
+        <span class="card-badge cb-red">Models</span>
+        <h3>The AI Engines</h3>
+        <p>Helium, Neon, Carbon, Flash-Lite, Nano: these are the raw AI systems. They're the engines powering everything else. When researchers talk about benchmarks and performance, they're talking about these.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-blue">Products</span>
+        <h3>The Apps</h3>
+        <p>Gemini.google.com is Google's ChatGPT equivalent. Gemini Notebook (formerly NotebookLM) is a source-grounded research tool. Gemini for Workspace brings AI into Gmail, Docs, Sheets. These are what end-users interact with.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-green">Platform</span>
+        <h3>The APIs</h3>
+        <p>Google AI Studio and the Gemini API let developers build their own products using Gemini's models. This is how you add Gemini to your own app, automate pipelines, or build agents.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="eyebrow">History</p>
+    <h2>From Bard to Gemini — a brief origin story</h2>
+    <p>Google released <strong>Bard</strong> in early 2023 as its first public AI chat product, a direct response to ChatGPT. Bard initially ran on LaMDA, then PaLM 2. It was widely criticised as underwhelming compared to GPT-4.</p>
+    <p>In December 2023, Google announced the <strong>Gemini model family</strong> — a ground-up rebuild designed for true multimodality from the start (more on what that means below). In February 2024, Bard was rebranded as the Gemini app, running the new models. The transition from Bard to Gemini marked a genuine shift in ambition, not just a name change.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>When</th><th>What happened</th><th>Why it matters</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="tag tag-k">Mar 2023</span></td>
+            <td>Bard launches</td>
+            <td>Google's first public AI chat. Ran on PaLM 2. Underwhelming reception.</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-k">Dec 2023</span></td>
+            <td>Gemini 1.0 announced</td>
+            <td>New model family: Ultra, Pro, Nano. Native multimodality from day one.</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-k">Feb 2024</span></td>
+            <td>Bard → Gemini app</td>
+            <td>Rebrand. Gemini 1.5 Pro introduces the 1M token context window.</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-k">May 2024</span></td>
+            <td>Gemini 1.5 Flash</td>
+            <td>A cheaper, faster model tier for high-volume tasks. Establishes Flash as a concept.</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-k">2025</span></td>
+            <td>Gemini 2.0 + thinking models</td>
+            <td>Reasoning capabilities added (step-by-step deliberation before answering). Gemini Nano on Pixel.</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-r">May 2026</span></td>
+            <td>Gemini 3.5 Flash &amp; Gemini Omni (Google I/O)</td>
+            <td>3.5 Flash outperformed 3.1 Pro at higher speed. Omni unified video creation.</td>
+          </tr>
+<tr><td>Jul 2026</td><td>NotebookLM becomes Gemini Notebook</td><td>Same source-grounded tool, now part of the Gemini family.</td></tr>
+<tr><td>Oct–Nov 2026</td><td>Gemini 4 family: Argon, Carbon, Neon, Hydrogen</td><td>A new generation, with element names.</td></tr>
+<tr><td>Dec 2026</td><td>Skills replace Gems; new Gemini agent; Gemini Helium</td><td>Reusable instructions, more autonomy and a new default model.</td></tr>
+
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="eyebrow">Core concept</p>
+    <h2>What "multimodal from the ground up" actually means</h2>
+    <p>Most AI assistants started as language models — trained on text, then had image understanding added later as a bolt-on. Gemini was different: it was pre-trained on text, images, audio, video, and code simultaneously.</p>
+
+    <div class="analogy">
+      <p>Think of the difference between someone who learned to speak, then learned to read, then later took a drawing class — versus someone who grew up in an environment where reading, speaking, drawing, and listening were all taught together from the start. The latter develops a more integrated understanding of how different modes of communication relate to each other.</p>
+    </div>
+
+    <p>This matters in practice because Gemini can reason <em>across</em> modalities in a single step. You can show it a photograph and ask a question that requires combining what it sees visually with what it knows textually — not as two separate tasks, but as one integrated thought.</p>
+  </div>
+
+  <div class="section">
+    <p class="eyebrow">Positioning</p>
+    <h2>Gemini vs. ChatGPT vs. Claude — honest comparison</h2>
+    <p>All three are capable frontier assistants. No single one is strictly better — the differences come down to ecosystem fit, specific strengths, and what you're trying to do.</p>
+
+    <div class="card-grid c3">
+      <div class="card">
+        <span class="card-badge cb-red">Gemini</span>
+        <h3>Strongest at</h3>
+        <p>Deep Google ecosystem integration (Search, Workspace, YouTube, Maps). Long context windows (1M tokens). Low-cost fast models at API scale. Deep Research. Gemini Notebook. Video work.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-ink">ChatGPT</span>
+        <h3>Strongest at</h3>
+        <p>A large set of apps and plugins. Strong reasoning models. Canvas for document editing. Very wide enterprise use.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-blue">Claude</span>
+        <h3>Strongest at</h3>
+        <p>Long-document analysis and nuanced writing. Strongest alignment research. Most careful reasoning on ambiguous problems. Enterprise-grade privacy controls and policy.</p>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /tab-overview -->
+
+
+<!-- ════════════════════════════════
+     TAB 2 — MODELS
+════════════════════════════════ -->
 <div class="tab-panel" id="tab-models">
-<div class="section"><p class="eyebrow ">Model family</p><h2>Picking an engine</h2><p>You do not need the strongest model for every job. A moped and a truck both get you there, but one is wrong for moving a piano.</p></div>
-<div class="sub-tabs"><button class="sub-tab active" onclick="switchSub('models','current')">Current Models</button><button class="sub-tab" onclick="switchSub('models','thinking')">Thinking Levels</button><button class="sub-tab" onclick="switchSub('models','specialist')">Specialist Models</button><button class="sub-tab" onclick="switchSub('models','compare')">Full Comparison</button></div><div class="sub-panel active" id="models-current"><div class="masthead section"><p class="eyebrow">Latest · 18 December 2026</p><h2>Gemini Helium <span class="badge bdg-new">New</span></h2><p>Helium is Google's newest model. It is made to be quick and efficient for coding, documents, video and everyday hard tasks. It replaces Gemini 4 Hydrogen and is the sensible first model to try.</p></div><div class="model-row"><div><div class="model-name">Gemini Helium</div><div class="model-desc">About 1M token context · thinking levels · text, image, audio, video and PDF in, text out</div></div><div class="model-price"><div class="model-rate">$1.50 / $7.50</div><div class="model-unit">input / output per 1M tokens</div></div></div><div class="model-row"><div><div class="model-name">Gemini 4 Neon</div><div class="model-desc">Complex software and science work</div></div><div class="model-price"><div class="model-rate">$3.00 / $15.00</div><div class="model-unit">input / output per 1M tokens</div></div></div><div class="model-row"><div><div class="model-name">Gemini 4 Carbon</div><div class="model-desc">Long background jobs and careful checking</div></div><div class="model-price"><div class="model-rate">$4.00 / $20.00</div><div class="model-unit">input / output per 1M tokens</div></div></div><div class="model-row"><div><div class="model-name">Gemini 3.5 Flash-Lite</div><div class="model-desc">Fastest and cheapest: translation, summaries, pulling data into JSON</div></div><div class="model-price"><div class="model-rate">$0.30 / $2.50</div><div class="model-unit">input / output per 1M tokens</div></div></div><div class="callout green"><p class="callout-label">How to choose</p><p>Start with <strong>Helium</strong>. Use <strong>Flash-Lite</strong> for huge volumes of simple jobs. Move to <strong>Neon</strong> or <strong>Carbon</strong> only when your own tests show Helium falls short. A <strong>token</strong> is a small chunk of text. The <strong>context window</strong> is how many tokens a model can hold at once.</p></div><div class="callout gold"><p class="callout-label">About the odd names</p><p>The newest models are named after chemical elements. Do not guess the order from the name. Check the release date on Google's model page.</p></div></div>
+
+  <div class="section">
+    <p class="eyebrow">Model family</p>
+    <h2>How to read the Gemini naming system</h2>
+    <p>Older Gemini names follow a simple pattern: <strong>generation number</strong> (2.5, 3, 3.5) + <strong>capability tier</strong> (Pro = most powerful, Flash = fast and efficient, Flash-Lite = ultra-cheap). The newest models are named after chemical elements, such as Helium, Neon and Carbon. Do not guess the order from the name. Check the release date. Nano and Omni are specialist models outside that system.</p>
+      <p>A quick intuition: if you're building something and don't know which to pick, start with <strong>Gemini Helium</strong>, then test cheaper or stronger models on your own examples.</p>
+    </div>
+
+  <div class="sub-tabs">
+    <button class="sub-tab active" onclick="switchSub('models','current')">Current Generation</button>
+    <button class="sub-tab" onclick="switchSub('models','thinking')">Thinking</button>
+    <button class="sub-tab" onclick="switchSub('models','specialist')">Specialist Models</button>
+    <button class="sub-tab" onclick="switchSub('models','compare')">Full Comparison</button>
+  </div>
+
+  <!-- Current -->
+  <div class="sub-panel active" id="models-current"><div class="masthead section"><p class="eyebrow">Latest · 18 December 2026</p><h2>Gemini Helium <span class="badge bdg-new">New</span></h2><p>Helium is Google's newest model. It is made to be quick and efficient for coding, documents, video and everyday hard tasks. It replaces Gemini 4 Hydrogen and is the sensible first model to try.</p></div><div class="model-row"><div><div class="model-name">Gemini Helium</div><div class="model-desc">About 1M token context · thinking levels · text, image, audio, video and PDF in, text out</div></div><div class="model-price"><div class="model-rate">$1.50 / $7.50</div><div class="model-unit">input / output per 1M tokens</div></div></div><div class="model-row"><div><div class="model-name">Gemini 4 Neon</div><div class="model-desc">Complex software and science work</div></div><div class="model-price"><div class="model-rate">$3.00 / $15.00</div><div class="model-unit">input / output per 1M tokens</div></div></div><div class="model-row"><div><div class="model-name">Gemini 4 Carbon</div><div class="model-desc">Long background jobs and careful checking</div></div><div class="model-price"><div class="model-rate">$4.00 / $20.00</div><div class="model-unit">input / output per 1M tokens</div></div></div><div class="model-row"><div><div class="model-name">Gemini 3.5 Flash-Lite</div><div class="model-desc">Fastest and cheapest: translation, summaries, pulling data into JSON</div></div><div class="model-price"><div class="model-rate">$0.30 / $2.50</div><div class="model-unit">input / output per 1M tokens</div></div></div><div class="callout green"><p class="callout-label">How to choose</p><p>Start with <strong>Helium</strong>. Use <strong>Flash-Lite</strong> for huge volumes of simple jobs. Move to <strong>Neon</strong> or <strong>Carbon</strong> only when your own tests show Helium falls short. A <strong>token</strong> is a small chunk of text. The <strong>context window</strong> is how many tokens a model can hold at once.</p></div><div class="callout gold"><p class="callout-label">About the odd names</p><p>The newest models are named after chemical elements. Do not guess the order from the name. Check the release date on Google's model page.</p></div></div>
 <div class="sub-panel" id="models-thinking"><div class="section"><p class="eyebrow blue">Reasoning</p><h2>Thinking levels</h2><p>Newer Gemini models can do private scratch work before they answer. You choose how much with a <strong>thinking level</strong>.</p><div class="analogy"><p>Answering a sum in your head, compared with working it out on paper and checking it.</p></div><div class="tbl-wrap"><table><thead><tr><th>Level</th><th>Use it for</th></tr></thead><tbody><tr><td>minimal</td><td>Simple lookups and sorting</td></tr><tr><td>low</td><td>Short, everyday requests</td></tr><tr><td>medium</td><td>Most writing and analysis</td></tr><tr><td>high (Helium default)</td><td>Hard problems and coding</td></tr><tr><td>xhigh</td><td>The toughest jobs, where waiting is fine</td></tr></tbody></table></div><pre><code>from google import genai
 
 client = genai.Client()
@@ -624,114 +759,719 @@ interaction = client.interactions.create(
     generation_config={"thinking_level": "low"},  <span class="c-comment"># faster and cheaper</span>
 )
 print(interaction.output_text)</code></pre><div class="callout blue"><p class="callout-label">Cost</p><p>Thinking uses tokens, and you pay for them as output. Helium starts at <strong>high</strong>. Turn it down for simple work.</p></div></div>
-</div>
+<div class="section"><h3>Where thinking came from: the 2.5 family</h3>
+      <p>Gemini 2.5 (Pro, Flash and Flash-Lite) was the first Gemini family to reason step by step before answering, much like OpenAI's o-series. It introduced a <strong>thinking budget</strong>: a number that caps how many tokens the model may spend reasoning. More budget means more accurate, slower and pricier; less means faster and cheaper. Newer models replace the number with the thinking levels above.</p>
+      <p>The rule of thumb still holds: a simple classification needs almost no thinking, while a hard coding or maths problem benefits from a lot. You may still meet 2.5 models in existing code. Google now steers users to newer ones, so check the deprecations page before relying on them.</p></div>
+  </div>
 <div class="sub-panel" id="models-specialist"><div class="section"><p class="eyebrow ">Specialists</p><h2>Models with one job</h2><div class="card-grid c2 section"><div class="card"><span class="card-badge cb-red">Images</span><h3>Nano Banana 3</h3><p>Makes and edits pictures. API ID: <code>gemini-nano-banana-3</code>.</p></div><div class="card"><span class="card-badge cb-blue">Video</span><h3>Gemini Omni 1.2 Flash</h3><p>Makes and edits video.</p></div><div class="card"><span class="card-badge cb-green">Voice</span><h3>Gemini Live 1</h3><p>Real-time talking, with voice and camera.</p></div><div class="card"><span class="card-badge cb-red">Music</span><h3>Lyria 4</h3><p>Creates and edits music.</p></div><div class="card"><span class="card-badge cb-blue">Speech</span><h3>TTS and Transcribe</h3><p>Text to speech, and speech to text.</p></div><div class="card"><span class="card-badge cb-green">On-device</span><h3>Gemini Nano</h3><p>A small model that runs on the phone itself. Good for privacy and offline use, but much less capable.</p></div></div></div>
-</div>
-<div class="sub-panel" id="models-compare"><div class="section"><p class="eyebrow ">Side by side</p><h2>Full comparison</h2><div class="tbl-wrap"><table><thead><tr><th>Model</th><th>API ID</th><th>Best for</th><th>Price in / out</th></tr></thead><tbody><tr><td>Helium</td><td><code>gemini-helium</code></td><td>Most tasks</td><td>$1.50 / $7.50</td></tr><tr><td>4 Neon</td><td><code>gemini-4-neon</code></td><td>Complex engineering</td><td>$3 / $15</td></tr><tr><td>4 Carbon</td><td><code>gemini-4-carbon</code></td><td>Long, careful jobs</td><td>$4 / $20</td></tr><tr><td>3.5 Flash-Lite</td><td><code>gemini-3.5-flash-lite</code></td><td>High volume</td><td>$0.30 / $2.50</td></tr></tbody></table></div><div class="callout gold"><p class="callout-label">Older models</p><p>You may still see 2.5 and 3.x names in old code. Google now points users to newer ones. Check the deprecations page before you rely on an old ID.</p></div></div>
-</div>
-</div>
+<div class="section"><h3>What Nano powers</h3><p>Gemini Nano is a heavily compressed model that runs on Android and Pixel devices: no network call, low delay, and data stays on the phone. It powers features like call screening, smart replies, live translation and Recorder summaries. Developers can reach it through Android's AICore APIs to add on-device AI to their apps.</p>
+      <h3>What makes Omni different</h3><p>Gemini Omni arrived at Google I/O 2026. It takes text, images, audio and video as input and produces video, edited clips or avatars, in one model instead of a chain of separate tools.</p>
+      <h3>Antigravity: the agent runtime</h3><p>Antigravity is Google's agent "harness": the machinery that runs when an agent takes many steps, such as searching the web, running code and reading files. In the API you can call it directly as the Antigravity agent (see Build with Gemini, Managed Agents). Think of it as the operating system for Gemini's agents.</p></div>
+  </div>
+<div class="sub-panel" id="models-compare">
+    <div class="tbl-wrap">
+      <table>
+<tr><th>Model</th><th>Best for</th><th>Context</th><th>Thinking</th><th>API ID</th><th>API cost (in / out)</th></tr>
+<tr><td><strong>Gemini Helium</strong></td><td>Agents, coding, multimodal: most tasks</td><td>~1M</td><td>Levels (default high)</td><td><code>gemini-helium</code></td><td>$1.50 / $7.50</td></tr>
+<tr><td><strong>Gemini 4 Neon</strong></td><td>Complex software and science work</td><td>See docs</td><td>Levels</td><td><code>gemini-4-neon</code></td><td>$3 / $15</td></tr>
+<tr><td><strong>Gemini 4 Carbon</strong></td><td>Long background jobs, careful checking</td><td>See docs</td><td>Levels</td><td><code>gemini-4-carbon</code></td><td>$4 / $20</td></tr>
+<tr><td><strong>3.5 Flash-Lite</strong></td><td>High volume: translation, extraction</td><td>~1M</td><td>Levels</td><td><code>gemini-3.5-flash-lite</code></td><td>$0.30 / $2.50</td></tr>
+<tr><td><strong>Gemini Nano</strong></td><td>On-device Android features</td><td>Small</td><td>—</td><td>Android AICore</td><td>N/A</td></tr>
+<tr><td><strong>Gemini Omni</strong></td><td>Video creation and editing</td><td>Multimodal</td><td>—</td><td>Omni 1.2 Flash</td><td>Subscription / API</td></tr>
+</table>
+    </div>
+  </div>
+
+</div><!-- /tab-models -->
+
+
+<!-- ════════════════════════════════
+     TAB 3 — PRODUCTS & PLANS
+════════════════════════════════ -->
 <div class="tab-panel" id="tab-products">
-<div class="sub-tabs"><button class="sub-tab active" onclick="switchSub('products','app')">Gemini App</button><button class="sub-tab" onclick="switchSub('products','workspace')">Workspace</button><button class="sub-tab" onclick="switchSub('products','notebook')">Gemini Notebook</button></div><div class="sub-panel active" id="products-app"><div class="section"><p class="eyebrow ">Consumer product</p><h2>The Gemini app</h2><p>This is the chat you use at gemini.google.com or on your phone. US prices are shown below. Prices and features differ by country.</p><div class="plan-grid"><div class="plan "><div class="plan-name">Free</div><div class="plan-price">$0 <span>/month</span></div><div class="plan-model">Helium</div><div class="plan-feat">Chat, images, Canvas</div><div class="plan-feat">Deep Research with limits</div><div class="plan-feat">Gemini Live and Skills</div><div class="plan-feat">15 GB storage</div></div><div class="plan sel"><div class="plan-name">AI Plus</div><div class="plan-price">$4.99 <span>/month</span></div><div class="plan-model">Helium, more usage</div><div class="plan-feat">2× the free limits</div><div class="plan-feat">Video creation and Daily Brief</div><div class="plan-feat">400 GB storage</div></div><div class="plan pro"><div class="plan-name">AI Pro</div><div class="plan-price">$19.99 <span>/month</span></div><div class="plan-model">Adds Gemini 4 Neon</div><div class="plan-feat">4× the free limits</div><div class="plan-feat">1M token context</div><div class="plan-feat">5 TB storage</div></div><div class="plan ult"><div class="plan-name">AI Ultra</div><div class="plan-price">$99.99+ <span>/month</span></div><div class="plan-model">Adds Gemini 4 Carbon</div><div class="plan-feat">5× Pro limits, or 20× at $199.99</div><div class="plan-feat">Earliest new features</div><div class="plan-feat">20 TB or more</div></div></div><div class="callout green"><p class="callout-label">Which plan?</p><p>Start free. Pay only when you hit a limit that really slows you down.</p></div></div>
+
+  <div class="sub-tabs">
+    <button class="sub-tab active" onclick="switchSub('products','app')">Gemini App</button>
+    <button class="sub-tab" onclick="switchSub('products','workspace')">Gemini for Workspace</button>
+    <button class="sub-tab" onclick="switchSub('products','notebooklm')">Gemini Notebook</button>
+  </div>
+
+  <!-- App -->
+  <div class="sub-panel active" id="products-app"><div class="section"><p class="eyebrow ">Consumer product</p><h2>The Gemini App — gemini.google.com</h2><p>Google's primary AI chat interface, its equivalent of ChatGPT or Claude: a general assistant in the browser or a mobile app, free with optional paid tiers.</p><p>This is the chat you use at gemini.google.com or on your phone. US prices are shown below. Prices and features differ by country.</p><div class="plan-grid"><div class="plan "><div class="plan-name">Free</div><div class="plan-price">$0 <span>/month</span></div><div class="plan-model">Helium</div><div class="plan-feat">Chat, images, Canvas</div><div class="plan-feat">Deep Research with limits</div><div class="plan-feat">Gemini Live and Skills</div><div class="plan-feat">15 GB storage</div></div><div class="plan sel"><div class="plan-name">AI Plus</div><div class="plan-price">$4.99 <span>/month</span></div><div class="plan-model">Helium, more usage</div><div class="plan-feat">2× the free limits</div><div class="plan-feat">Video creation and Daily Brief</div><div class="plan-feat">400 GB storage</div></div><div class="plan pro"><div class="plan-name">AI Pro</div><div class="plan-price">$19.99 <span>/month</span></div><div class="plan-model">Adds Gemini 4 Neon</div><div class="plan-feat">4× the free limits</div><div class="plan-feat">1M token context</div><div class="plan-feat">5 TB storage</div></div><div class="plan ult"><div class="plan-name">AI Ultra</div><div class="plan-price">$99.99+ <span>/month</span></div><div class="plan-model">Adds Gemini 4 Carbon</div><div class="plan-feat">5× Pro limits, or 20× at $199.99</div><div class="plan-feat">Earliest new features</div><div class="plan-feat">20 TB or more</div></div></div><div class="callout green"><p class="callout-label">Which plan?</p><p>Start free. Pay only when you hit a limit that really slows you down.</p></div></div>
 <div class="section"><p class="eyebrow ">Recently changed</p><h2>Skills and the Gemini agent</h2><div class="card-grid c2 section"><div class="card"><span class="card-badge cb-red">Skills</span><h3>Saved instructions</h3><p>A <strong>Skill</strong> is a set of instructions you reuse. Type <code>/</code> and its name. Skills replace <strong>Gems</strong>. Personal accounts lost Gems in December 2026. Work accounts follow in 2027.</p></div><div class="card"><span class="card-badge cb-blue">Agent</span><h3>Does steps for you</h3><p>The new Gemini agent can work on several tasks and use Gmail and Calendar. It asks before acting. It launched on 14 December in English in a few countries, including the US. It may not be in yours yet.</p></div></div><div class="callout gold"><p class="callout-label">Stay in charge</p><p>An agent with access to your mail can make real mistakes. Connect only what it needs and read before you approve.</p></div></div>
 </div>
-<div class="sub-panel" id="products-workspace"><div class="section"><p class="eyebrow ">Business product</p><h2>Gemini in Google Workspace</h2><p><strong>Workspace</strong> is Google's set of work apps. Gemini sits inside them. What you get depends on your company's plan and admin.</p><div class="card-grid c3 section"><div class="card"><span class="card-badge cb-red">Gmail</span><h3>Write and catch up</h3><p>Draft replies and summarise long threads.</p></div><div class="card"><span class="card-badge cb-blue">Docs</span><h3>First drafts</h3><p>Start a document from your files and notes.</p></div><div class="card"><span class="card-badge cb-green">Sheets</span><h3>Plain-language tables</h3><p>Describe the tracker you want and check the formulas.</p></div><div class="card"><span class="card-badge cb-red">Slides</span><h3>Decks</h3><p>Build slides from a document.</p></div><div class="card"><span class="card-badge cb-blue">Drive</span><h3>Ask your files</h3><p>Ask questions across documents and follow the links back.</p></div><div class="card"><span class="card-badge cb-green">Meet</span><h3>Notes</h3><p>Take meeting notes and list actions.</p></div></div><div class="callout blue"><p class="callout-label">Privacy</p><p>Work accounts and personal accounts have different data rules. Ask your admin before you paste company data anywhere.</p></div></div>
-</div>
-<div class="sub-panel" id="products-notebook"><div class="section"><p class="eyebrow ">Research tool</p><h2>Gemini Notebook (was NotebookLM)</h2><p>You add your own sources: PDFs, pages, videos, notes. It answers from those and links to the passage it used.</p><div class="analogy"><p>An open-book exam where the only books allowed are yours.</p></div><div class="card-grid c3 section"><div class="card"><span class="card-badge cb-red">Audio</span><h3>Audio Overview</h3><p>Turns your sources into a spoken discussion.</p></div><div class="card"><span class="card-badge cb-blue">Study</span><h3>Quizzes and cards</h3><p>Makes quizzes, flashcards and mind maps.</p></div><div class="card"><span class="card-badge cb-green">Output</span><h3>Reports and slides</h3><p>Drafts reports, tables and slide decks.</p></div></div><div class="tbl-wrap"><table><thead><tr><th>Free plan</th><th>Limit</th></tr></thead><tbody><tr><td>Notebooks</td><td>100</td></tr><tr><td>Sources per notebook</td><td>50</td></tr><tr><td>Paid plans</td><td>Higher limits</td></tr></tbody></table></div><div class="callout gold"><p class="callout-label">Still check</p><p>Grounded in your sources does not mean always right. Click the citation for anything that matters.</p></div></div>
-</div>
-</div>
-<div class="tab-panel" id="tab-research">
-<div class="section"><p class="eyebrow ">Power feature</p><h2>Deep Research</h2><p>Deep Research is a mode that plans a search, reads many web pages and writes a report with links.</p><div class="analogy"><p>Asking a junior researcher for a short report, instead of asking a librarian one question.</p></div><div class="steps section"><div class="step"><div class="step-n">1</div><div class="step-body"><h3>Plan</h3><p>It splits your question into smaller ones. Read the plan and fix it.</p></div></div><div class="step"><div class="step-n">2</div><div class="step-body"><h3>Search</h3><p>It runs many searches.</p></div></div><div class="step"><div class="step-n">3</div><div class="step-body"><h3>Read</h3><p>It opens pages and notes what they say.</p></div></div><div class="step"><div class="step-n">4</div><div class="step-body"><h3>Combine</h3><p>It compares sources and looks for gaps.</p></div></div><div class="step"><div class="step-n">5</div><div class="step-body"><h3>Write</h3><p>It gives you a report with citations.</p></div></div></div><p>A run takes minutes, not seconds.</p></div>
-<div class="section"><p class="eyebrow ">Use it well</p><h2>Good questions, honest limits</h2><div class="card-grid c2 section"><div class="card"><span class="card-badge cb-red">Good</span><h3>Compare options</h3><p>"Compare three vector databases on cost and hosting for a small team."</p></div><div class="card"><span class="card-badge cb-blue">Good</span><h3>Map a topic</h3><p>"What rules apply to a small EU web shop collecting emails?"</p></div><div class="card"><span class="card-badge cb-green">Weak</span><h3>Quick facts</h3><p>Normal chat is faster for one date or one definition.</p></div><div class="card"><span class="card-badge cb-red">Limit</span><h3>It can be wrong</h3><p>It may misread a page or trust a weak one. Open the key links yourself.</p></div></div><div class="callout green"><p class="callout-label">A strong pairing</p><p>Run Deep Research, then add the report and its best sources to a Gemini Notebook. Add your own notes there and keep asking.</p></div></div>
-</div>
-<div class="tab-panel" id="tab-build">
-<div class="section"><p class="eyebrow ">Developers</p><h2>AI Studio and the Gemini API</h2><p><strong>Google AI Studio</strong> is a browser workbench. Test prompts there, then create an <strong>API key</strong>. A key is a secret password for your code.</p><div class="analogy"><p>AI Studio is the test kitchen. The API is how you serve the dish in your own restaurant.</p></div></div>
-<div class="callout gold"><p class="callout-label">Read this first</p><p>On the free tier, Google may use your inputs and outputs to improve its products. On the paid tier it does not. Never put private data in a free-tier test.</p></div><div class="section"><p class="eyebrow ">Five minutes</p><h2>First call</h2><pre><code>pip install -U google-genai
-export GEMINI_API_KEY="your-key"   <span class="c-comment"># keep keys out of your code</span></code></pre><pre><code>from google import genai
+<div class="sub-panel" id="products-workspace">
+    <div class="section">
+      <p class="eyebrow green">Business product</p>
+      <h2>Gemini for Workspace</h2>
+      <p>Gemini is embedded into every major Google Workspace app — Gmail, Docs, Sheets, Slides, Drive, Meet, and Chat. Since January 2025, many of these features are <strong>included at no extra cost</strong> in Business Standard and above plans. Previously they required a $30/user/month add-on.</p>
 
+      <div class="callout green">
+        <p class="callout-label">Workspace Intelligence — the Semantic Layer (2026)</p>
+        <p>Google introduced a "unified semantic layer" connecting Gmail, Docs, Sheets, and Chat through Gemini. In practice, this means Gemini can synthesise data from across all your workspace apps simultaneously. When you ask Gemini to draft a document, it can pull relevant context from emails, past spreadsheets, and chat threads in one step — without you having to copy-paste anything.</p>
+      </div>
+    </div>
+
+    <div class="card-grid c2 section">
+      <div class="card">
+        <span class="card-badge cb-blue">Gmail</span>
+        <h3>AI Inbox &amp; Drafting</h3>
+        <p>Filters low-priority messages and highlights what needs your attention. Summarises long email threads in seconds. "Help me write" drafts full emails from bullet points, matching your tone from past messages.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-green">Docs</span>
+        <h3>Blank Page to First Draft</h3>
+        <p>"Help me create" generates fully formatted first drafts by synthesising your files, emails, chats, and relevant web sources simultaneously. "Match writing style" maintains consistent tone across documents worked on by multiple people.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-gold">Sheets</span>
+        <h3>Spreadsheets from Natural Language</h3>
+        <p>Describe what you need in plain English — "a project tracker with status, owner, and deadline columns, colour-coded by status" — and Gemini builds it, including formulas, pivot tables, and styled charts.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-red">Slides</span>
+        <h3>Deck Generation</h3>
+        <p>Generate a full slide deck from a topic description or an existing document. Applies coherent visual themes, writes speaker notes, and can pull data from connected Sheets to auto-populate charts.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-ink">Drive</span>
+        <h3>Ask Questions Across Files</h3>
+        <p>"What were the key decisions from Q4's board decks?" — Gemini searches across your entire Drive and answers with direct citations to the source files, without you opening anything.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-blue">Meet</span>
+        <h3>Meeting Notes &amp; Catch-Up</h3>
+        <p>Live meeting notes and summaries with action items. "Catch me up" summarises a long Chat thread. Meeting recordings produce auto-summaries sent directly to Gmail after the call ends.</p>
+      </div>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Workspace Plan</th><th>Gemini Access</th><th>Approx. Price/user</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Business Starter</td><td>Gemini in Gmail only (~5 prompts/day), limited Gemini app access</td><td>~$6/mo</td></tr>
+          <tr><td><strong>Business Standard</strong></td><td><strong>Full Gemini across all apps</strong> (no add-on needed since Jan 2025)</td><td>~$12/mo</td></tr>
+          <tr><td>Business Plus</td><td>Full Gemini + enhanced features and audit controls</td><td>~$18/mo</td></tr>
+          <tr><td>Enterprise</td><td>Full Gemini + data protection + admin controls</td><td>Custom</td></tr>
+        </tbody>
+      </table>
+    </div>
+  <div class="section"><p>Plan prices are approximate and change by country and billing period. Work accounts and personal accounts have different data rules, so ask your admin before pasting company data anywhere.</p></div>
+</div>
+
+  <!-- Gemini Notebook -->
+  <div class="sub-panel" id="products-notebooklm">
+    <div class="section">
+      <p class="eyebrow blue">Research tool</p>
+      <h2>Gemini Notebook (was NotebookLM)</h2>
+      <p>Gemini Notebook, known as NotebookLM until July 2026, is one of Google's most distinctive AI products, and one that often surprises people who try it. Unlike a general chatbot that draws on everything it was ever trained on, Gemini Notebook is <strong>source-grounded</strong>: you upload your own documents, and it only draws from those sources when answering. It won't hallucinate internet facts because it's not looking at the internet — it's looking at your material.</p>
+
+      <div class="analogy">
+        <p>Imagine having a research assistant who has read every document you've uploaded — completely, carefully — and can answer questions, compare sources, and spot contradictions across all of them simultaneously. That's the core Gemini Notebook experience. The key word is "your sources" — it's not Google Search, it's your private knowledge base made queryable.</p>
+      </div>
+    </div>
+
+    <div class="card-grid c2 section">
+      <div class="card">
+        <span class="card-badge cb-blue">Audio</span>
+        <h3>Audio Overview</h3>
+        <p>Turn any set of sources into a podcast-style conversation between two AI hosts who discuss the material naturally, as if explaining it to each other. Widely praised as genuinely useful for dense content — listen on your commute while your phone screen is off.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-red">Video</span>
+        <h3>Video Overview <span class="badge bdg-b">Pro/Ultra</span></h3>
+        <p>Generates a short explainer video complete with visuals, animations, and narration based on your sources. Gemini Notebook acts as scriptwriter, producer, and animator. Good for turning technical material into shareable explainers.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-green">Output</span>
+        <h3>Custom Output Formats</h3>
+        <p>Beyond answering questions in chat, Gemini Notebook can produce PDF reports with charts and tables, detailed spreadsheets, student worksheets, FAQ documents, and slide decks — all grounded in your source material, not invented from thin air.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-gold">Sync</span>
+        <h3>Notebooks in Gemini</h3>
+        <p>Two-way sync between the Gemini app and Gemini Notebook. Add a source in the Gemini chat interface and it appears in Gemini Notebook automatically, and vice versa. Start research in chat, continue with Gemini Notebook's deeper analysis tools — seamlessly.</p>
+      </div>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Feature</th><th>Free</th><th>AI Pro / Ultra</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Number of notebooks</td><td>100</td><td>Expanded limits</td></tr>
+          <tr><td>Sources per notebook</td><td>50</td><td>300+</td></tr>
+          <tr><td>Audio Overview</td><td>Yes</td><td>Yes</td></tr>
+          <tr><td>Video Overview</td><td>No</td><td>Yes</td></tr>
+          <tr><td>Deep Research integration</td><td>Limited</td><td>Full</td></tr>
+          <tr><td>Cloud code sandbox per notebook</td><td>No</td><td>Yes</td></tr>
+          <tr><td>Custom output formats (PDF, sheets)</td><td>No</td><td>Yes</td></tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div><!-- /tab-products -->
+
+
+<!-- ════════════════════════════════
+     TAB 4 — DEEP RESEARCH
+════════════════════════════════ -->
+<div class="tab-panel" id="tab-research">
+
+  <div class="section">
+    <p class="eyebrow blue">Power feature</p>
+    <h2>Deep Research — autonomous, multi-step web research</h2>
+    <p>Deep Research is not a smarter web search. It's something closer to delegating a research task to an analyst and coming back an hour later to a written report. You give it a topic or question; it builds a research plan, runs dozens of targeted Google searches, reads the source pages in full, integrates the findings, and writes a multi-page report with inline citations.</p>
+    <p>The output isn't a bullet-pointed list of search results. It's a synthesised document — more like something a human researcher would produce after an afternoon of work.</p>
+  </div>
+
+  <div class="callout blue">
+    <p class="callout-label">How the loop works</p>
+    <p>Deep Research operates in five stages: <strong>Plan</strong> (map out what sub-questions need answering), <strong>Search</strong> (run targeted Google searches for each), <strong>Read</strong> (retrieve and read source pages in full), <strong>Synthesise</strong> (integrate findings, resolve contradictions, identify gaps), <strong>Write</strong> (produce a structured report with cited sources). The whole process takes 2–8 minutes depending on complexity. You can watch it work in real time.</p>
+  </div>
+
+  <div class="section">
+    <p class="eyebrow">Use cases</p>
+    <h2>What Deep Research is genuinely good at</h2>
+
+    <ul class="feat-list">
+      <li>
+        <span class="fl-mark">Comp</span>
+        <div><strong>Competitive analysis</strong> — "Research the five biggest competitors to my SaaS product in the project management space, covering pricing, positioning, strengths, and weaknesses." Returns a structured, sourced document.</div>
+      </li>
+      <li>
+        <span class="fl-mark">Tech</span>
+        <div><strong>Technical landscape surveys</strong> — "Survey vector database options for RAG today — compare Pinecone, Weaviate, Qdrant, pgvector, and Chroma on cost, performance, and managed hosting." Gets specific and technical.</div>
+      </li>
+      <li>
+        <span class="fl-mark">Prod</span>
+        <div><strong>Consumer product research</strong> — "Research the best mechanical keyboards under $150 for daily typing, aggregating specs, real-world reviews, and recurring complaints." Pulls from review sites, forums, and spec sheets simultaneously.</div>
+      </li>
+      <li>
+        <span class="fl-mark">Reg</span>
+        <div><strong>Regulatory and policy topics</strong> — "Summarise GDPR requirements for a startup processing EU user data — key obligations, comparison with CCPA, common traps." Sources official documentation and trusted legal commentary.</div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <p class="eyebrow red">Limitations</p>
+    <h2>What to watch out for</h2>
+
+    <div class="card-grid c3">
+      <div class="card">
+        <span class="card-badge cb-gold">Time</span>
+        <h3>It takes time</h3>
+        <p>Deep Research runs for 2–8 minutes on complex topics. It is not a fast tool. Use regular Gemini chat for quick lookups; reserve Deep Research for tasks worth the wait.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-red">Scope</span>
+        <h3>Public web only</h3>
+        <p>It can only access publicly available pages. Paywalled research, private databases, internal documents, and content behind logins are not available to it.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-ink">Verify</span>
+        <h3>Still check key claims</h3>
+        <p>Deep Research cites sources, but it can misread or over-generalise from them. Verify the critical claims against the cited links yourself, especially before acting on the findings.</p>
+      </div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <div class="section">
+    <p class="eyebrow green">Pro workflow</p>
+    <h2>Deep Research → Gemini Notebook — the full research pipeline</h2>
+    <p>The most powerful research workflow pairs both tools. Deep Research handles the broad web sweep; Gemini Notebook handles deep analysis of sources plus your private context.</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-n">1</div>
+        <div class="step-body">
+          <h3>Run Deep Research on your topic</h3>
+          <p>Write a focused research question — specific is better than vague. Let it run. Review the report and sources list when it finishes.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-n">2</div>
+        <div class="step-body">
+          <h3>Send the report and sources to Gemini Notebook</h3>
+          <p>Export both the final report and all source URLs directly into a new or existing Notebook. The research and its sources become grounded source material.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-n">3</div>
+        <div class="step-body">
+          <h3>Add your own private sources</h3>
+          <p>Upload internal documents, past notes, relevant PDFs. Gemini Notebook now holds both the web research and your private context in the same notebook.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-n">4</div>
+        <div class="step-body">
+          <h3>Generate outputs across both contexts</h3>
+          <p>Ask questions that blend web research with your internal material. Generate an Audio Overview to brief your team. Export a PDF report or slide deck — all grounded in cited sources.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /tab-research -->
+
+
+<!-- ════════════════════════════════
+     TAB 5 — BUILD WITH GEMINI
+════════════════════════════════ -->
+<div class="tab-panel" id="tab-build">
+
+  <div class="sub-tabs">
+    <button class="sub-tab active" onclick="switchSub('build','studio')">AI Studio</button>
+    <button class="sub-tab" onclick="switchSub('build','api')">Gemini API</button>
+    <button class="sub-tab" onclick="switchSub('build','agents')">Managed Agents</button>
+    <button class="sub-tab" onclick="switchSub('build','start')">Quick Start</button>
+  </div>
+
+  <!-- AI Studio -->
+  <div class="sub-panel active" id="build-studio">
+    <div class="section">
+      <p class="eyebrow">Free developer tool</p>
+      <h2>Google AI Studio — aistudio.google.com</h2>
+      <p>AI Studio is a free browser-based workspace for building with Gemini. No local setup required. You can experiment with every model, craft system instructions, generate API keys, and build and deploy full applications without ever leaving the browser.</p>
+      <p>Think of AI Studio as three tools in one: a prompt playground (for experimenting), an API key manager (for integrating into your own apps), and a full application builder.</p>
+    </div>
+
+    <div class="card-grid c2 section">
+      <div class="card">
+        <span class="card-badge cb-blue">Prototype</span>
+        <h3>Prompt Playground</h3>
+        <p>Test any Gemini model with any prompt. Adjust settings such as thinking level and safety. Add system instructions to define the model's persona and constraints. Try multimodal inputs — upload images, audio, video. Iterate without writing code.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-green">Access</span>
+        <h3>API Key Management</h3>
+        <p>Generate and manage Gemini API keys. The free tier is enough to build and test a small app. Limits differ by model and change often, so check them in AI Studio. On the free tier, Google may use your inputs and outputs to improve its products, so never test with private data.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-gold">Build</span>
+        <h3>Android App Builder <span class="badge bdg-new">2026</span></h3>
+        <p>Describe an Android app in plain English, get back a working Kotlin project. Native Android code generation directly in AI Studio — export and open in Android Studio when ready.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-red">Ship</span>
+        <h3>One-click Cloud Run Deploy</h3>
+        <p>Deploy an AI Studio app to Google Cloud Run with a single click. Firebase integration adds authentication, database, and hosting — building a full-stack production app without switching tools.</p>
+      </div>
+    </div>
+
+    <div class="callout blue">
+      <p class="callout-label">Deep Research in AI Studio (Preview — 2026)</p>
+      <p>Gemini Deep Research is available in developer preview inside AI Studio with added capabilities: collaborative research planning (share and edit research plans with teammates), data visualisation tools, and MCP (Model Context Protocol) support for connecting your own private data sources to the research loop.</p>
+    </div>
+  </div>
+
+  <!-- API -->
+  <div class="sub-panel" id="build-api">
+    <div class="section">
+      <p class="eyebrow blue">Developer platform</p>
+      <h2>Gemini API — key features and pricing</h2>
+      <p>The Gemini API is a straightforward REST interface with official SDKs for Python and JavaScript/TypeScript. Here are the features most likely to change how you build:</p>
+    </div>
+
+    <div class="card-grid c2 section">
+      <div class="card">
+        <span class="card-badge cb-blue">Search</span>
+        <h3>Google Search Grounding</h3>
+        <p>Attach live Google Search to any API call. The model decides when to search, runs the query, retrieves results, and grounds its answer in what it finds. Dramatically reduces hallucinations on time-sensitive or factual topics.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-green">Tools</span>
+        <h3>Function Calling</h3>
+        <p>Define tools (functions in your app) and Gemini decides when to call them. See the example below. The model returns a structured JSON call; your app executes it and returns the result; the conversation continues. This is how you connect Gemini to external APIs and databases.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-gold">Files</span>
+        <h3>Multimodal File Search <span class="badge bdg-new">2026</span></h3>
+        <p>The File Search API now supports multimodal search — natively embed and search through images using <code>gemini-embedding-2</code>. Build image-searchable knowledge bases without managing a separate vector database.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-red">Events</span>
+        <h3>Event-Driven Webhooks <span class="badge bdg-new">2026</span></h3>
+        <p>Register a webhook URL for Batch API jobs and long-running operations. When the job finishes, Gemini sends a POST to your endpoint. Eliminates polling loops in production pipelines.</p>
+      </div>
+    </div>
+
+    <div class="section"><h3>Function calling, step by step</h3><p>The model never runs your code. It asks you to run a function, you run it, and you send the result back. Treat the arguments as untrusted input: check them before doing anything that changes data.</p><pre><code>from google import genai
+import json
+
+client = genai.Client()
+
+def get_order_status(order_id):            <span class="c-comment"># your own function</span>
+    return {"order_id": order_id, "status": "shipped"}
+
+tool = {
+    "type": "function",
+    "name": "get_order_status",
+    "description": "Look up the status of a customer order.",
+    "parameters": {
+        "type": "object",
+        "properties": {"order_id": {"type": "string"}},
+        "required": ["order_id"],
+    },
+}
+
+first = client.interactions.create(
+    model="gemini-helium", tools=[tool], input="Where is order A123?")
+
+results = []
+for step in first.steps:
+    if step.type == "function_call" and step.name == "get_order_status":
+        data = get_order_status(**step.arguments)   <span class="c-comment"># your code runs it</span>
+        results.append({
+            "type": "function_result",
+            "name": step.name,
+            "call_id": step.id,                      <span class="c-comment"># must match the call</span>
+            "result": [{"type": "text", "text": json.dumps(data)}],
+        })
+
+if results:
+    final = client.interactions.create(
+        model="gemini-helium", tools=[tool],         <span class="c-comment"># send tools again</span>
+        previous_interaction_id=first.id, input=results)
+    print(final.output_text)
+else:
+    print(first.output_text)</code></pre></div>
+    <div class="section"><h3>API Pricing — per 1M tokens (December 2026)</h3>
+<div class="model-row"><div><div class="model-name">Gemini Helium</div><div class="model-desc">Recommended for most builds · image, audio, video and PDF input</div></div><div class="model-price"><div class="model-rate">$1.50 / $7.50</div><div class="model-unit">input / output per 1M tokens</div></div></div>
+<div class="model-row"><div><div class="model-name">Gemini 4 Neon</div><div class="model-desc">Complex engineering and science</div></div><div class="model-price"><div class="model-rate">$3.00 / $15.00</div><div class="model-unit">input / output per 1M tokens</div></div></div>
+<div class="model-row"><div><div class="model-name">Gemini 4 Carbon</div><div class="model-desc">Long, careful background jobs</div></div><div class="model-price"><div class="model-rate">$4.00 / $20.00</div><div class="model-unit">input / output per 1M tokens</div></div></div>
+<div class="model-row"><div><div class="model-name">Gemini 3.5 Flash-Lite</div><div class="model-desc">Lowest cost · high-volume classification and translation</div></div><div class="model-price"><div class="model-rate">$0.30 / $2.50</div><div class="model-unit">input / output per 1M tokens</div></div></div>
+    </div>
+  </div>
+<div class="sub-panel" id="build-agents">
+    <div class="section">
+      <p class="eyebrow red">Agentic AI</p>
+      <h2>Managed Agents — autonomous task execution via API</h2>
+      <p>A regular API call is a single request-response cycle: you send a prompt, you get an answer. A Managed Agent is something different — it's an autonomous loop. You give it a task; it reasons about what steps to take, executes tools (web search, code execution, file operations), observes results, plans next steps, and keeps going until the task is complete. Then it returns the final result to you.</p>
+
+      <div class="analogy">
+        <p>The difference between a regular API call and a Managed Agent is like the difference between asking someone a question versus delegating a project. The question gets one answer. The project gets worked on autonomously — the person figures out what needs doing, does it, checks their work, and comes back when it's done.</p>
+      </div>
+    </div>
+
+    <pre><code><span class="c-comment"># Start a managed agent: one call, many steps in a cloud sandbox (preview)</span>
+from google import genai
+
+client = genai.Client()
+job = client.interactions.create(
+    agent="antigravity-preview-09-2026",   <span class="c-comment"># preview IDs change; check the docs</span>
+    environment="remote",                  <span class="c-comment"># a fresh, isolated Linux sandbox</span>
+    input="""Research the top 5 open-source vector databases by GitHub stars.
+For each, find the star count, latest release date and whether it supports
+multimodal embeddings. Return a JSON array with source links.""",
+)
+print(job.output_text)
+print(job.environment_id)   <span class="c-comment"># reuse it to continue with the same files</span></code></pre>
+
+    <div class="card-grid c3">
+      <div class="card">
+        <span class="card-badge cb-blue">Safety</span>
+        <h3>Isolated Execution</h3>
+        <p>Each agent runs inside an isolated Linux environment managed by Google, separate from your own machine. Isolation is not a guarantee: still limit what the agent can reach, and do not hand it secrets or sensitive data without checking the terms.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-green">Toolbox</span>
+        <h3>Built-in Tools</h3>
+        <p>Agents can use Google Search, run code, read and write files, and optionally call your own tools through function calling. You choose which tools to expose.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge cb-gold">Memory</span>
+        <h3>State Within a Run</h3>
+        <p>Agents keep state across steps: earlier tool outputs stay in context, and files stay in the sandbox if you reuse its environment ID. Long-running agents can build on earlier steps without you managing any memory explicitly.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick start -->
+  <div class="sub-panel" id="build-start">
+    <div class="section">
+      <p class="eyebrow green">Getting started</p>
+      <h2>From zero to first API call — five minutes</h2>
+    </div>
+
+    <div class="steps section">
+      <div class="step">
+        <div class="step-n">1</div>
+        <div class="step-body">
+          <h3>Get an API key</h3>
+          <p>Visit <strong>aistudio.google.com</strong>, sign in with your Google account, click "Get API key". There is a free tier with no credit card needed. Its limits differ by model.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-n">2</div>
+        <div class="step-body">
+          <h3>Install the SDK</h3>
+        </div>
+      </div>
+    </div>
+
+    <pre><code><span class="c-comment"># Python</span>
+pip install -U google-genai
+export GEMINI_API_KEY="your-key"    <span class="c-comment"># keep keys out of your code</span>
+<span class="c-comment"># Node.js</span>
+npm install @google/genai</code></pre>
+<div class="section"><h3>First call</h3></div>
+<pre><code>from google import genai
 client = genai.Client()   <span class="c-comment"># reads GEMINI_API_KEY</span>
 
 interaction = client.interactions.create(
     model="gemini-helium",
-    input="Explain webhooks to someone who knows email.",
+    input="Explain vector databases to someone who knows SQL but nothing about AI.",
 )
-print(interaction.output_text)</code></pre><p>This is the <strong>Interactions API</strong>, which Google now recommends. The older <code>generate_content</code> method still works with Helium.</p></div>
-<div class="section"><p class="eyebrow ">Add-ons</p><h2>Instructions, search and follow-ups</h2><pre><code>first = client.interactions.create(
+print(interaction.output_text)</code></pre>
+<div class="section"><p>This is the <strong>Interactions API</strong>, which Google now recommends. The older <code>generate_content</code> method still works.</p><h3>Add a system instruction</h3></div>
+<pre><code>interaction = client.interactions.create(
     model="gemini-helium",
-    system_instruction="Answer in short, plain sentences.",
-    tools=[{"type": "google_search"}],   <span class="c-comment"># check current facts</span>
+    system_instruction="You are a concise technical writer. Use bullet points. Avoid jargon.",
+    generation_config={"thinking_level": "low"},   <span class="c-comment"># faster and cheaper</span>
+    input="Explain how webhooks work.",
+)
+print(interaction.output_text)</code></pre>
+<div class="section"><h3>Add Google Search grounding</h3></div>
+<pre><code><span class="c-comment"># The model searches Google when it judges the question needs current facts</span>
+interaction = client.interactions.create(
+    model="gemini-helium",
+    tools=[{"type": "google_search"}],
     input="What changed in the Gemini API this month?",
 )
-print(first.output_text)
-
-<span class="c-comment"># Ask a follow-up. Tools and instructions are NOT carried over,</span>
-<span class="c-comment"># so send them again if you need them.</span>
-second = client.interactions.create(
+print(interaction.output_text)</code></pre>
+<div class="section"><h3>Follow-up questions</h3><p>Pass the previous ID to continue a chat. Tools and instructions are not carried over, so send them again. Interactions are stored by default; set <code>store=False</code> to opt out.</p></div>
+<pre><code>second = client.interactions.create(
     model="gemini-helium",
-    previous_interaction_id=first.id,
-    system_instruction="Answer in short, plain sentences.",
+    previous_interaction_id=interaction.id,
     input="Which of those would matter to a beginner?",
 )
-print(second.output_text)</code></pre><div class="callout blue"><p class="callout-label">Storage</p><p>Interactions are saved by default: 1 day on the free tier, 55 days on the paid tier. Set <code>store=False</code> to opt out. Then follow-ups and background jobs will not work.</p></div></div>
-<div class="section"><p class="eyebrow ">Agents</p><h2>Long jobs in the background</h2><p>An <strong>agent</strong> takes several steps on its own. Google offers agents such as Deep Research through the same API. This one is still a preview, so its ID may change.</p><pre><code>import time
+print(second.output_text)</code></pre>
 
-job = client.interactions.create(
-    agent="deep-research-preview-04-2026",
-    input="Compare rail passes for two weeks in Japan.",
-    background=True,            <span class="c-comment"># required for agents</span>
-)
+  </div>
 
-while True:
-    job = client.interactions.get(job.id)
-    if job.status == "completed":
-        print(job.output_text)
-        break
-    if job.status != "in_progress":   <span class="c-comment"># failed, cancelled, etc.</span>
-        raise SystemExit(f"Stopped: {job.status}")
-    time.sleep(10)</code></pre><div class="callout gold"><p class="callout-label">Cost control</p><p>An agent can use far more tokens than one call. Set a budget alert and test with small jobs.</p></div></div>
-</div>
+</div><!-- /tab-build -->
+
+
+<!-- ════════════════════════════════
+     TAB 6 — A–Z EXAMPLE
+════════════════════════════════ -->
 <div class="tab-panel" id="tab-az">
-<div class="section"><p class="eyebrow ">A–Z Example Project</p><h2>Building LunaLens</h2><p>LunaLens is a made-up travel research app. Follow it from idea to launch, one step at a time.</p></div>
-<div class="az-wrap"><div class="az-item" id="az1"><div class="az-head" onclick="toggleAZ('az1')"><div class="az-num">1</div><div class="az-title">Test the idea in AI Studio</div><div class="az-label">No code</div><div class="az-chevron">▶</div></div><div class="az-body"><p>Nadia wants a travel planner for slow travellers. Before coding, she tries the prompt in AI Studio with Helium.</p><pre><code>You plan trips for slow travellers.
-Give: neighbourhoods, best season, three local ideas,
-how to get around, a rough daily budget,
-and one honest warning.</code></pre></div></div><div class="az-item" id="az2"><div class="az-head" onclick="toggleAZ('az2')"><div class="az-num">2</div><div class="az-title">Set up the project</div><div class="az-label">Key and files</div><div class="az-chevron">▶</div></div><div class="az-body"><p>She creates an API key and keeps it out of her code.</p><pre><code>pip install -U google-genai flask
 
-export GEMINI_API_KEY="your-key"
+  <div class="masthead section">
+    <p class="eyebrow">A–Z Example Project</p>
+    <h2>Building LunaLens — a Gemini-powered travel research app</h2>
+    <p>LunaLens is a travel planning assistant for slow travellers. Users describe a destination and travel style, and LunaLens returns a curated trip plan built from real-time web research — specific neighbourhoods, seasonal considerations, practical logistics. We build it from prototype to deployed product, step by step.</p>
+  </div>
 
-lunalens/
-  app.py      <span class="c-comment"># the web server</span>
-  planner.py  <span class="c-comment"># talks to Gemini</span></code></pre></div></div><div class="az-item" id="az3"><div class="az-head" onclick="toggleAZ('az3')"><div class="az-num">3</div><div class="az-title">Write the planner</div><div class="az-label">Search grounding</div><div class="az-chevron">▶</div></div><div class="az-body"><p><strong>Grounding</strong> means the model checks real sources before answering.</p><pre><code><span class="c-comment"># planner.py</span>
+  <div class="az-wrap">
+
+    <div class="az-item" id="az1">
+      <div class="az-head" onclick="toggleAZ('az1')">
+        <div class="az-num">1</div>
+        <div class="az-title">Prototype the prompt in AI Studio</div>
+        <div class="az-label">aistudio.google.com · no code</div>
+        <div class="az-chevron">▶</div>
+      </div>
+      <div class="az-body">
+        <p>Before writing any code, test the core idea in AI Studio's Prompt Playground. Iterate on the system instruction and output format until they're solid — this prevents wasting dev time on the wrong approach.</p>
+        <p>Open AI Studio, create a new Prompt, select <strong>Gemini Helium</strong>, and paste this system instruction:</p>
+        <pre><code><span class="c-comment"># LunaLens system instruction — v1 prototype</span>
+You are a travel research assistant for slow travellers who prefer depth over breadth.
+When given a destination and travel style, produce a structured trip plan covering:
+- Best neighbourhoods to base yourself in (with reasoning)
+- Optimal time of year and what changes by season
+- Three "local insider" experiences most tourists miss
+- Practical logistics: getting there, getting around, realistic daily budget
+- One honest warning or trade-off about this destination
+
+Return your response as valid JSON only, with these keys:
+neighbourhoods, timing, insider_tips, logistics, honest_caveat</code></pre>
+        <p>Test with "Barcelona, solo slow traveller, 3 weeks, food and architecture focus." Iterate on phrasing until the JSON output is consistent and useful. Save the system instruction — you'll use it in the next step.</p>
+      </div>
+    </div>
+
+    <div class="az-item" id="az2">
+      <div class="az-head" onclick="toggleAZ('az2')">
+        <div class="az-num">2</div>
+        <div class="az-title">Get an API key and set up the project</div>
+        <div class="az-label">API key · Python · project structure</div>
+        <div class="az-chevron">▶</div>
+      </div>
+      <div class="az-body">
+        <p>In AI Studio, click <strong>Get API key → Create API key</strong>. Store it as an environment variable — never hardcode it in your source files.</p>
+        <pre><code><span class="c-comment"># .env (add this file to .gitignore)</span>
+<span class="c-key">GEMINI_API_KEY</span>=<span class="c-str">your_api_key_here</span>
+
+<span class="c-comment"># Install dependencies</span>
+pip install google-genai python-dotenv flask gunicorn</code></pre>
+        <p>Create the project structure:</p>
+        <pre><code>lunalens/
+├── app.py          <span class="c-comment"># Flask web server</span>
+├── gemini.py       <span class="c-comment"># Gemini API client</span>
+├── .env            <span class="c-comment"># API keys (gitignored)</span>
+└── templates/
+    └── index.html  <span class="c-comment"># Simple frontend</span></code></pre>
+      </div>
+    </div>
+
+    <div class="az-item" id="az3">
+      <div class="az-head" onclick="toggleAZ('az3')">
+        <div class="az-num">3</div>
+        <div class="az-title">Wire up the Gemini client with Search grounding</div>
+        <div class="az-label">gemini.py · search grounding</div>
+        <div class="az-chevron">▶</div>
+      </div>
+      <div class="az-body">
+        <p>Create <code>gemini.py</code> with the system instruction from Step 1. Attach Google Search grounding so the model can look up current, real-world information about any destination rather than relying solely on its training data.</p>
+        <pre><code><span class="c-comment"># gemini.py</span>
+import os, json
 from google import genai
+from dotenv import load_dotenv
 
-client = genai.Client()
+load_dotenv()
+client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
-RULES = """You plan trips for slow travellers.
-Give neighbourhoods, season, local ideas, transport,
-rough budget and one honest warning. Say what to double-check."""
+SYSTEM = """[paste your refined system instruction here]"""
 
-def plan(place: str, days: int) -&gt; str:
-    result = client.interactions.create(
+def parse_json(text: str) -&gt; dict:
+    <span class="c-comment"># models sometimes wrap JSON in ``` fences, so cut to the outer braces</span>
+    return json.loads(text[text.find("{"):text.rfind("}") + 1])
+
+def get_trip_plan(destination: str, style: str, duration: str) -&gt; dict:
+    prompt = f"Destination: {destination}\nTravel style: {style}\nDuration: {duration}\nReturn valid JSON only."
+    interaction = client.interactions.create(
         model="gemini-helium",
-        system_instruction=RULES,
-        tools=[{"type": "google_search"}],
-        input=f"{days} days in {place}",
+        system_instruction=SYSTEM,
+        tools=[{"type": "google_search"}],   <span class="c-comment"># ground in real search results</span>
+        input=prompt,
     )
-    return result.output_text</code></pre></div></div><div class="az-item" id="az4"><div class="az-head" onclick="toggleAZ('az4')"><div class="az-num">4</div><div class="az-title">Add the web page</div><div class="az-label">Flask</div><div class="az-chevron">▶</div></div><div class="az-body"><p>One small route takes the form and returns the plan.</p><pre><code><span class="c-comment"># app.py</span>
-from flask import Flask, request
-from planner import plan
+    return parse_json(interaction.output_text)</code></pre>
+      </div>
+    </div>
+
+    <div class="az-item" id="az4">
+      <div class="az-head" onclick="toggleAZ('az4')">
+        <div class="az-num">4</div>
+        <div class="az-title">Upgrade to a Managed Agent for obscure destinations</div>
+        <div class="az-label">managed agent · deep research mode</div>
+        <div class="az-chevron">▶</div>
+      </div>
+      <div class="az-body">
+        <p>The standard grounded call works well for popular destinations. For less-documented places (rural Oaxaca, the Faroe Islands in winter, small towns in rural Japan), you want deeper research. Add a Managed Agent path for these cases:</p>
+        <pre><code>def get_deep_trip_plan(destination: str, style: str, duration: str) -&gt; dict:
+    task = f"""Research this destination thoroughly for a slow traveller.
+Destination: {destination} | Style: {style} | Duration: {duration}
+
+Steps:
+1. Search for current travel advisories and entry requirements
+2. Research neighbourhoods for long-stay visitors (not tourist zones)
+3. Look up seasonal patterns and events for the coming 12 months
+4. Find traveller reports from the last 6 months
+5. Combine into JSON with keys:
+   neighbourhoods, timing, insider_tips, logistics, honest_caveat
+
+Return ONLY valid JSON. No markdown."""
+    job = client.interactions.create(
+        agent="antigravity-preview-09-2026",
+        environment="remote",
+        input=task,
+    )
+    return parse_json(job.output_text)</code></pre>
+        <p>Use the standard call for major cities (fast, cheap, good results). Use the agent call for obscure or complex destinations (thorough, 2–3 min). A simple heuristic: if the user toggles "Deep Research mode" in the UI, use the agent path.</p>
+      </div>
+    </div>
+
+    <div class="az-item" id="az5">
+      <div class="az-head" onclick="toggleAZ('az5')">
+        <div class="az-num">5</div>
+        <div class="az-title">Build the Flask API and connect the frontend</div>
+        <div class="az-label">app.py · Flask</div>
+        <div class="az-chevron">▶</div>
+      </div>
+      <div class="az-body">
+        <p>Wire the Gemini client to a minimal Flask API with two routes:</p>
+        <pre><code><span class="c-comment"># app.py</span>
+<span class="c-kw">from</span> flask <span class="c-kw">import</span> Flask, request, jsonify, render_template
+<span class="c-kw">from</span> gemini <span class="c-kw">import</span> get_trip_plan, get_deep_trip_plan
 
 app = Flask(__name__)
 
-@app.post("/plan")
-def make_plan():
-    data = request.get_json()
-    days = min(int(data["days"]), 30)      <span class="c-comment"># limit what users can ask</span>
-    place = str(data["place"])[:80]
-    return {"plan": plan(place, days)}</code></pre></div></div><div class="az-item" id="az5"><div class="az-head" onclick="toggleAZ('az5')"><div class="az-num">5</div><div class="az-title">Offer a deep version</div><div class="az-label">Agent</div><div class="az-chevron">▶</div></div><div class="az-body"><p>For little-known places, a "research more" button starts the Deep Research agent from the Build tab. It runs in the background, so the page shows "still working" and checks again later.</p></div></div><div class="az-item" id="az6"><div class="az-head" onclick="toggleAZ('az6')"><div class="az-num">6</div><div class="az-title">Test before launch</div><div class="az-label">Quality and cost</div><div class="az-chevron">▶</div></div><div class="az-body"><p>Nadia checks ten places she knows well. She finds one outdated opening time. She adds a line asking users to confirm times and prices. She also sets a spending alert.</p></div></div><div class="az-item" id="az7"><div class="az-head" onclick="toggleAZ('az7')"><div class="az-num">7</div><div class="az-title">Launch</div><div class="az-label">Cloud Run</div><div class="az-chevron">▶</div></div><div class="az-body"><p><strong>Cloud Run</strong> is Google's service for running a small web app. She stores the key as a secret, not in the code.</p><pre><code>gcloud run deploy lunalens --source . \
-  --region europe-west4 \
-  --set-secrets GEMINI_API_KEY=gemini-key:latest
-<span class="c-comment"># Keep it private until you add a login and rate limits.</span></code></pre><p>Add a <code>requirements.txt</code> with <code>flask</code>, <code>google-genai</code> and <code>gunicorn</code> first.</p></div></div></div><div class="callout green"><p class="callout-label">What we built</p><p>A small app that plans trips with Helium and live search, with an optional deep research path. Next steps would be a login, rate limits and saving plans.</p></div><p style="font-size:.8rem;opacity:.7;margin-top:24px">Checked December 2026 against Google AI Studio docs (models, pricing, Gemini Helium, Interactions), gemini.google release notes and plans, and Google's Skills transition pages. Some plan details come from recent third-party summaries. Confirm prices before you buy.</p></div>
-</main>
+@app.route(<span class="c-str">"/"</span>)
+<span class="c-kw">def</span> <span class="c-fn">index</span>(): <span class="c-kw">return</span> render_template(<span class="c-str">"index.html"</span>)
+
+@app.route(<span class="c-str">"/plan"</span>, methods=[<span class="c-str">"POST"</span>])
+<span class="c-kw">def</span> <span class="c-fn">plan</span>():
+    d = request.json
+    fn = get_deep_trip_plan <span class="c-kw">if</span> d.get(<span class="c-str">"deep"</span>) <span class="c-kw">else</span> get_trip_plan
+    <span class="c-kw">return</span> jsonify(fn(d[<span class="c-str">"destination"</span>], d[<span class="c-str">"style"</span>], d[<span class="c-str">"duration"</span>]))
+
+<span class="c-kw">if</span> __name__ == <span class="c-str">"__main__"</span>: app.run(debug=<span class="c-kw">True</span>)</code></pre>
+      </div>
+    </div>
+
+    <div class="az-item" id="az6">
+      <div class="az-head" onclick="toggleAZ('az6')">
+        <div class="az-num">6</div>
+        <div class="az-title">Add a Gemini Notebook export for deeper planning</div>
+        <div class="az-label">Gemini Notebook integration</div>
+        <div class="az-chevron">▶</div>
+      </div>
+      <div class="az-body">
+        <p>For users who want to go deeper — saving the plan, adding their own notes, generating an Audio Overview — add a "Save to Notebook" feature. Format the trip plan as a structured document and present it alongside instructions for importing into Gemini Notebook.</p>
+        <p>There is no simple public API for adding files to a personal notebook that we rely on here. The practical workflow is: format the plan as a clean Markdown document, let the user download it, and link them to Gemini Notebook with instructions to upload it as a source. Users with notebooks inside the Gemini app can add the file there, and it syncs to Gemini Notebook.</p>
+      </div>
+    </div>
+
+    <div class="az-item" id="az7">
+      <div class="az-head" onclick="toggleAZ('az7')">
+        <div class="az-num">7</div>
+        <div class="az-title">Deploy to Cloud Run</div>
+        <div class="az-label">Dockerfile · gcloud · production</div>
+        <div class="az-chevron">▶</div>
+      </div>
+      <div class="az-body">
+        <p>AI Studio's one-click deploy is the fastest path. In AI Studio: <strong>File → Deploy to Cloud Run → authenticate → Deploy</strong>. AI Studio packages and deploys automatically.</p>
+        <p>For more control, deploy manually:</p>
+        <pre><code><span class="c-comment"># requirements.txt lists: google-genai python-dotenv flask gunicorn</span>
+<span class="c-comment"># Dockerfile</span>
+FROM python:3.12-slim
+WORKDIR /app
+COPY . .
+RUN pip install -r requirements.txt
+CMD [<span class="c-str">"gunicorn"</span>, <span class="c-str">"app:app"</span>, <span class="c-str">"--bind"</span>, <span class="c-str">"0.0.0.0:8080"</span>]
+
+<span class="c-comment"># Deploy via CLI</span>
+gcloud run deploy lunalens \
+  --source . \
+  --region us-central1 \
+  --no-allow-unauthenticated \
+  --set-secrets GEMINI_API_KEY=gemini-key:latest</code></pre>
+        <p>Keep it private until you add a login and rate limits, or strangers can spend your money. As a rough guide, one standard plan with 1,000 tokens in and 2,000 out costs under 2 cents on Helium, before search fees and thinking tokens. Agent runs cost much more, so measure a few and set a spending alert.</p>
+      </div>
+    </div>
+
+  </div><!-- /az-wrap -->
+
+  <div class="callout green" style="margin-top: 32px;">
+    <p class="callout-label">What we built</p>
+    <p>A fully deployed travel research app powered by Gemini Helium with Google Search grounding for standard queries, Managed Agents for deep research on obscure destinations, a Gemini Notebook export path for deeper offline planning, and Cloud Run hosting — operational from the free tier for early-stage traffic.</p>
+  </div>
+
+</div><!-- /tab-az -->
+
+
+<p style="font-size:.8rem;opacity:.7;margin:28px 0 0">Checked December 2026 against Google AI Studio and Gemini API docs, gemini.google release notes and plans, and Google's Skills transition pages. Some plan and Workspace details come from third-party summaries or earlier checks. Confirm prices before you buy.</p></main>
+
 <script>
   function switchTab(name) {
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
